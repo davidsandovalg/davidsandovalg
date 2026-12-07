@@ -1,150 +1,91 @@
 # David Fernando Sandoval Gómez
 
-**Desarrollador Full Stack PHP/Laravel | JavaScript · Vue.js · APIs REST · ERP/SaaS · Bases de Datos**
-📍 Cali, Colombia · 🌎 Disponible para trabajo remoto LATAM / España / internacional
-🔗 LinkedIn: https://www.linkedin.com/in/davidfernandosandovalgomez
-📧 Email: [dag621@hotmail.es](mailto:dag621@hotmail.es)
+### Software Architect | Senior Software Engineer | Technical Lead
 
----
+**Software Architecture · Full-Stack Engineering · AI-Native Engineering · Engineering Governance**
 
-## Sobre mí
+📍 Cali, Colombia | 🌎 Open to international remote opportunities and relocation  
+📧 [davidsandoval0621@gmail.com](mailto:davidsandoval0621@gmail.com) | 🔗 [LinkedIn](https://www.linkedin.com/in/davidfernandosandovalgomez)
 
-Soy Desarrollador Full Stack con más de 13 años de experiencia en desarrollo, implementación y soporte de sistemas empresariales para organizaciones públicas y privadas.
+## Sobre mí | About Me
 
-Mi experiencia principal está en **PHP, Laravel, JavaScript, APIs REST, bases de datos relacionales e integraciones empresariales**. He trabajado en plataformas **ERP/SaaS**, sistemas institucionales, licenciamiento urbanístico, módulos administrativos, reportes, automatización de procesos y aplicaciones en producción.
+Soy arquitecto de software e ingeniero de software senior con más de 13 años de trayectoria profesional en tecnología, incluyendo diseño, desarrollo, implementación y evolución de sistemas empresariales para organizaciones públicas y privadas.
 
-He participado en todo el ciclo de vida del software: levantamiento de requerimientos, análisis funcional, modelado de bases de datos, desarrollo backend/frontend, construcción de APIs, pruebas, documentación, despliegue, capacitación y soporte a usuarios.
+Mi experiencia abarca arquitectura, ingeniería Full Stack, liderazgo técnico, integraciones empresariales, plataformas ERP/SaaS, seguridad y continuidad operativa. Trabajo con diferentes ecosistemas tecnológicos y selecciono las herramientas según las necesidades del negocio y del sistema, no al contrario.
 
-También tengo experiencia en soporte productivo, optimización de procesos, administración de bases de datos, integración entre sistemas y acompañamiento técnico a equipos de desarrollo.
+Incorporo inteligencia artificial y agentes especializados en actividades de ingeniería, manteniendo el criterio técnico, la supervisión humana y la responsabilidad sobre los resultados.
 
-Actualmente estoy fortaleciendo mi enfoque en **Vue.js 3, TypeScript, buenas prácticas frontend y desarrollo de aplicaciones integradas con APIs REST**.
+## Pilares profesionales | Professional Pillars
 
----
+| Área | Enfoque |
+| --- | --- |
+| Software Architecture | Diseño de sistemas, arquitectura modular, modelado de dominio, APIs, integraciones y modernización. |
+| Software Engineering | Desarrollo Full Stack, sistemas empresariales, rendimiento, resiliencia e integridad transaccional. |
+| AI-Native Engineering | Investigación, desarrollo, revisión y pruebas asistidas por IA; coordinación de agentes y supervisión humana. |
+| Engineering Governance | Seguridad, calidad, auditoría técnica, revisión independiente y validación basada en evidencias. |
 
-## Stack principal
+## Tecnologías | Technologies
 
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat\&logo=php\&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat\&logo=laravel\&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat\&logo=javascript\&logoColor=black)
-![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat\&logo=vuedotjs\&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat\&logo=typescript\&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat\&logo=mysql\&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat\&logo=microsoftsqlserver\&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat\&logo=docker\&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat\&logo=linux\&logoColor=black)
-![REST API](https://img.shields.io/badge/REST_APIs-009688?style=flat\&logo=fastapi\&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat&logo=laravel&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat&logo=vuedotjs&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
 
-**Backend:** PHP · Laravel · PHP nativo · APIs REST · Web Services
-**Frontend:** JavaScript · Vue.js · TypeScript · jQuery · AJAX · AngularJS · HTML · CSS
-**Bases de datos:** MySQL · SQL Server · PostgreSQL · MariaDB
-**DevOps / Entornos:** Docker · Git · Linux · Windows Server
-**Sistemas empresariales:** ERP · SaaS · DMS · Integraciones · Reportes · Automatización de procesos
-**IA aplicada:** apoyo en análisis técnico, documentación, revisión de código, depuración y refactorización
+- **Backend y APIs:** PHP, Laravel, REST APIs, Web Services, webhooks.
+- **Frontend y móvil:** JavaScript, TypeScript, Vue.js, Flutter, AngularJS, jQuery, AJAX.
+- **Datos:** MySQL, PostgreSQL, MariaDB, SQL Server.
+- **Infraestructura y mensajería:** Docker, Linux, Git, GitHub, AWS, RabbitMQ.
+- **IA aplicada a ingeniería:** OpenAI Codex, Claude, agentic workflows, revisión y validación asistidas.
+- **Conocimientos adicionales:** Python, Django y React.
 
----
+Estas tecnologías representan distintos niveles de experiencia y conocimiento. Estoy abierto a nuevos lenguajes, frameworks y ecosistemas.
 
-## Experiencia destacada
+## Experiencia destacada | Selected Experience
 
-### Trade Unify ERP
+- **Dropi — Senior Software Engineer (2026):** integraciones logísticas internacionales, APIs, webhooks, mensajería asíncrona, seguridad, auditoría técnica y pruebas. Utilicé Claude y agentes de IA proporcionados por la organización en actividades de ingeniería.
+- **Trade Unify ERP — Senior Software Engineer / Technical Lead (2023–2026):** desarrollo y evolución de software empresarial, integraciones, estabilidad productiva, revisión de código y coordinación técnica.
+- **ISSEI — Autor y desarrollador principal:** diseño y desarrollo de un sistema de licenciamiento urbanístico, automatización de procesos regulados, gestión documental y modernización de software en producción.
+- **Amaxonia Latin y Alcaldía de Cali:** soluciones empresariales e institucionales, análisis funcional, desarrollo web, bases de datos e integración de sistemas.
 
-Desarrollo y evolución de plataforma ERP/SaaS para operación empresarial, con módulos de ventas, compras, inventario, caja, proveedores, finanzas y procesos administrativos.
+## Metodología | Engineering Methodology
 
-* Desarrollo de módulos empresariales con PHP, Laravel, MySQL, JavaScript, APIs REST y Docker.
-* Implementación de funcionalidades backend y frontend para procesos operativos, reportes e integraciones.
-* Construcción y mantenimiento de APIs REST para comunicación entre módulos y servicios externos.
-* Soporte en producción, mejora de rendimiento, estabilización de funcionalidades y continuidad operativa.
-* Coordinación técnica, revisión de entregables y acompañamiento a desarrolladores.
+Comprender el sistema antes de modificarlo. Evaluar alternativas antes de decidir. Verificar los resultados antes de integrar cambios.
 
-**Tecnologías:** PHP · Laravel · MySQL · JavaScript · APIs REST · Docker · Git · Flutter
+```mermaid
+flowchart TD
+    A[Comprensión del problema] --> B[Análisis y diseño]
+    B --> C[Implementación]
+    C --> D[Revisión y pruebas]
+    D --> E{Criterios de aceptación}
+    E -->|No| C
+    E -->|Sí| F[Aprobación humana e integración]
+```
 
----
+La IA amplía las capacidades del ingeniero, pero no sustituye los fundamentos, el criterio profesional ni la responsabilidad técnica.
 
-### ISSEI – Sistema de Licenciamiento Urbanístico
+## Proyectos y aprendizaje continuo | Projects & Learning
 
-Sistema propio para la gestión integral de procesos de licenciamiento urbanístico en Colombia.
+Mis repositorios públicos están orientados a compartir conocimiento, experimentar con tecnologías y demostrar buenas prácticas de ingeniería. Respeto la confidencialidad y la propiedad intelectual de los proyectos profesionales y privados en los que participo.
 
-* Autor y desarrollador principal del sistema.
-* Levantamiento de requerimientos, casos de uso, historias de usuario, diagramas y diseño de base de datos.
-* Desarrollo inicial en PHP nativo y reconstrucción completa posterior en Laravel.
-* Automatización de procesos, generación de documentos, reportes y control de tiempos.
-* Implementación de funcionalidad para conteo de días hábiles excluyendo sábados, domingos y festivos.
-* Mantenimiento y actualización conforme a normativa urbanística vigente.
+## Oportunidades profesionales | Open to Work
 
-**Tecnologías:** PHP · Laravel · MySQL · JavaScript · jQuery · AJAX · HTML · CSS · Web Services
+Disponible para posiciones de Software Architect, Solution Architect, Senior Software Engineer, Technical Lead y roles de ingeniería de producto e IA aplicada al desarrollo de software.
 
----
-
-### Amaxonia Latin
-
-Desarrollo, soporte e implementación de soluciones empresariales tipo ERP.
-
-* Desarrollo de funcionalidades para módulos de ventas, compras, caja, proveedores, inventario y combustibles.
-* Trabajo frontend con Vue.js y JavaScript.
-* Mantenimiento y desarrollo sobre sistemas existentes en Visual Basic 6.0.
-* Administración y consultas en SQL Server.
-* Soporte técnico/funcional de alto nivel, capacitación, implementación y estabilización de soluciones.
-
-**Tecnologías:** Vue.js · JavaScript · PHP · Laravel · Visual Basic 6.0 · SQL Server · MySQL · APIs REST
-
----
-
-### Alcaldía de Cali
-
-Desarrollo de sistemas institucionales orientados a procesos internos, interoperabilidad y gestión de información pública.
-
-* Desarrollo de aplicaciones web con PHP, Laravel, AngularJS, JavaScript y MySQL.
-* Diseño de modelos de datos, interfaces web, backend e integraciones.
-* Implementación de APIs REST y Web Services.
-* Documentación técnica, capacitación a usuarios y acompañamiento en puesta en marcha.
-
-**Tecnologías:** PHP · Laravel · AngularJS · JavaScript · MySQL · APIs REST · Web Services
-
----
-
-## Proyectos públicos y repositorios
-
-La mayoría de proyectos empresariales en los que he trabajado pertenecen a clientes o entidades privadas, por lo que su código fuente no puede ser publicado.
-
-Actualmente estoy construyendo repositorios demo para mostrar buenas prácticas en:
-
-* Laravel API REST
-* Vue.js 3 + TypeScript
-* CRUD empresarial
-* Autenticación
-* MySQL / PostgreSQL
-* Docker
-* Documentación técnica
-
----
-
-## Qué estoy buscando
-
-Busco oportunidades como:
-
-* Desarrollador Full Stack PHP/Laravel
-* Senior Laravel Developer
-* Backend PHP/Laravel
-* Full Stack JavaScript/Vue.js
-* Desarrollador PHP nativo
-* Consultor técnico ERP
-* Analista/desarrollador senior de sistemas empresariales
-
-Me interesan especialmente proyectos relacionados con **ERP, SaaS, APIs REST, sistemas empresariales, automatización de procesos, integraciones y productos en producción**.
-
----
+Trabajo remoto desde Colombia y apertura a reubicación internacional según las condiciones de contratación.
 
 ## English Summary
 
-Full Stack Developer with 13+ years of experience building and maintaining business software, ERP/SaaS platforms, REST APIs, database-driven systems and enterprise integrations.
+Software Architect, Senior Software Engineer and Technical Lead with 13+ years of professional experience in technology. My background spans enterprise software, full-stack engineering, architecture, system integration, application security and software quality.
 
-Main stack: **PHP, Laravel, JavaScript, Vue.js, REST APIs, MySQL, SQL Server, Docker and Linux**.
-
-Available for remote opportunities in LATAM, Spain and international teams.
+I take a technology-agnostic approach to engineering and use AI-assisted development and agentic workflows with human oversight and technical accountability. Open to remote opportunities and international relocation.
 
 ---
 
-## Contacto
-
-📍 Cali, Valle del Cauca, Colombia
-📧 Email: [dag621@hotmail.es](mailto:dag621@hotmail.es)
-🔗 LinkedIn: https://www.linkedin.com/in/davidfernandosandovalgomez
+**Technology is a tool. Engineering is the ability to understand, design, build and validate solutions.**
